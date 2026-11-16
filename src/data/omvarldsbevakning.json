@@ -258,5 +258,31 @@
     ],
     "workflowStatus": "publicerad",
     "addedAt": "2026-10-05"
+  },
+  {
+    "id": "imy-granskning-arbetsformedlingen-ai-system-2026",
+    "title": "IMY granskar Arbetsförmedlingens AI-system för arbetssökande",
+    "publisher": "Integritetsskyddsmyndigheten (IMY)",
+    "publisherType": "myndighet",
+    "publicationDate": "2026-11-05",
+    "url": "https://www.imy.se/nyheter/imy-granskar-arbetsformedlingens-ai-system-for-arbetssokande/",
+    "accessedAt": "2026-11-16",
+    "language": "sv",
+    "summary": "Integritetsskyddsmyndigheten har inlett tillsyn av Arbetsförmedlingens statistiska AI-baserade bedömningsstöd för programmet Rusta och matcha. Granskningen gäller hur systemet fungerar och hur personuppgifter behandlas när handläggare bedömer vilka arbetsmarknadsinsatser en arbetssökande kan få.",
+    "keyTakeaways": [
+      "IMY ska granska hur AI-systemet fungerar och hur Arbetsförmedlingen informerar arbetssökande om behandlingen av deras personuppgifter.",
+      "Tillsynen omfattar behandlingens laglighet och nödvändighet samt vilka personuppgifter som behövs.",
+      "IMY ska också granska om automatiserat beslutsfattande förekommer i systemet.",
+      "Myndigheten anger att AI i offentlig sektor är ett prioriterat område för tillsyn och vägledning under 2026.",
+      "Tillsynen är inledd men inte avgjord; källan innehåller därför inga slutsatser om att Arbetsförmedlingen har brutit mot dataskyddsregler."
+    ],
+    "relatedTopicIds": [
+      "arbetsmarknad",
+      "offentlig-sektor",
+      "integritet",
+      "reglering"
+    ],
+    "workflowStatus": "publicerad",
+    "addedAt": "2026-11-16"
   }
 ]

@@ -530,5 +530,12 @@
     "title": "Sveriges deltagande i europeiska AI-gigafabriker har uppdaterats",
     "description": "Omvärldsbevakningen har uppdaterats efter riksdagens beslut och regeringens nästa steg i EuroHPC-satsningen. Sverige åtar sig 50 miljoner euro under fem år för beräkningskraft och en svensk nod kopplad till en AI-gigafabrik i Finland.",
     "type": "innehall"
+  },
+  {
+    "id": "2026-11-16-imy-arbetsformedlingen-ai-system",
+    "date": "2026-11-16",
+    "title": "IMY:s tillsyn av Arbetsförmedlingens AI-system har lagts till",
+    "description": "Omvärldsbevakningen har kompletterats med IMY:s inledda granskning av Arbetsförmedlingens AI-baserade bedömningsstöd. Tillsynen gäller personuppgiftsbehandling, information till arbetssökande och frågan om automatiserat beslutsfattande.",
+    "type": "innehall"
   }
 ]

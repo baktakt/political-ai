@@ -1319,5 +1319,22 @@
       "Regeringens pressmeddelande beskriver ett bemyndigande och ett upphandlingssteg; det visar inte att anläggningarna är färdigställda eller i drift."
     ],
     "notes": "Regeringens officiella pressmeddelande från den 22 oktober 2026 och riksdagens färdigbehandlade betänkande 2026/27:FiU12 öppnades och lästes. Titel, datum, riksdagsbeslutet den 21 oktober, åtagandet på 50 miljoner euro under fem år, Skatteverkets befogenhet och inriktningen mot en svensk nod kopplad till en AI-gigafabrik i Finland kontrollerades. Den befintliga omvärldsposten från juli uppdaterades i stället för att en näraliggande post duplicerades. Redaktionell kontroll bekräftade neutral svenska, källtrogen återgivning, korrekt regerings- och riksdagsattribution, synlig primärkälla och att åtgärden inte används som belägg för något partis ståndpunkt."
+  },
+  {
+    "id": "granskning-imy-arbetsformedlingen-ai-system-2026-11-16",
+    "partyId": null,
+    "reviewer": "Hermes (AI-assisterad research och redaktionell granskning)",
+    "reviewDate": "2026-11-16",
+    "topicsReviewed": [
+      "arbetsmarknad",
+      "offentlig-sektor",
+      "integritet",
+      "reglering"
+    ],
+    "unresolvedQuestions": [
+      "IMY:s tillsyn är inledd men inte avgjord; källan visar inte om Arbetsförmedlingens behandling är laglig eller om automatiserat beslutsfattande faktiskt förekommer.",
+      "Pressmeddelandet beskriver inte vilka personuppgifter systemet använder, hur modellen är konstruerad eller när tillsynen väntas vara klar."
+    ],
+    "notes": "IMY:s officiella pressmeddelande från den 5 november 2026 öppnades och lästes i sin helhet. Titel, myndighetsavsändare, publiceringsdatum, systemets användningsområde och de frågor som tillsynen omfattar kontrollerades. Posten har lagts till i omvärldsbevakningen och används inte som belägg för något partis ståndpunkt. Redaktionell kontroll bekräftade neutral svenska, källtrogen återgivning, korrekt ämneskoppling, synlig primärkälla och tydlig åtskillnad mellan en inledd tillsyn och ett avgörande."
   }
 ]
