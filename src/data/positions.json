@@ -605,20 +605,22 @@
     "id": "l-utbildning",
     "partyId": "l",
     "topicId": "utbildning",
-    "summary": "Liberalerna kopplar AI i skolan främst till källkritik och grundläggande kunskaper. I valmanifestet 2026 skriver partiet att när AI är vardag blir det ännu viktigare att varje ung människa får kunskaper för att vara källkritisk, och partiet vill samtidigt genomföra ett AI-kunskapslyft för vardag och arbete.",
-    "detailedPosition": "I Liberalernas valmanifest 2026, kapitlet om skola och bildning, anges att läskrisen ska mötas med läroböcker, litteratur och lärarledd undervisning och att det, när AI är vardag, blir ännu viktigare att varje ung människa får kunskaper för att vara källkritisk. Samma valmanifest innehåller även förslaget om ett AI-kunskapslyft så att fler kan använda AI i vardagen och på jobbet. Partiets AI-sida anger därutöver att Sverige behöver utbilda fler inom teknik, matematik och naturvetenskap. Valmanifestet innehåller inte detaljerade förslag om generativ AI i undervisningen, examination, fuskhantering eller likvärdig tillgång till AI-verktyg. Tolkning: partiets dokumenterade utbildningslinje betonar källkritik, basfärdigheter och bred AI-kompetens snarare än regler för AI-användning i klassrummet.",
-    "evidenceStatus": "generell_dokumenterad",
+    "summary": "Liberalerna vill genomföra ett nationellt AI-kunskapslyft och ge skolor förutsättningar att motverka AI-fusk. Partiet betonar även källkritik, grundläggande kunskaper och bred AI-kompetens.",
+    "detailedPosition": "I kommittémotion 2026/27:2690 föreslår Liberalerna ett nationellt AI-kunskapslyft för medborgare, arbetstagare, företagare och offentliganställda samt att skolor ska ges förutsättningar att motverka AI-fusk. Motionen anger att AI-kunskap bör stärkas inom utbildning, arbetsliv och offentlig sektor, men preciserar inte vilka verktyg eller regler skolorna ska få för att hantera fusk. I valmanifestet 2026 skriver partiet sedan tidigare att källkritiska kunskaper blir viktigare när AI är vardag. Källorna innehåller inte närmare förslag om examination, lärarverktyg, elevdata eller likvärdig tillgång till AI-verktyg.",
+    "evidenceStatus": "konkret_forslag",
     "evidenceTypes": [
-      "valmanifest"
+      "valmanifest",
+      "motion"
     ],
-    "confidenceExplanation": "Klassningen bygger på två öppnade valmanifestkapitel från Liberalernas valmanifest 2026 samt partiets AI-sida. Källorna är officiella och aktuella, men AI-skrivningarna om utbildning är övergripande och saknar detaljer om exempelvis prov, fusk, lärarverktyg eller elevdata.",
+    "confidenceExplanation": "Kommittémotion 2026/27:2690 är partinivåmaterial och innehåller uttryckliga riksdagsyrkanden om ett nationellt AI-kunskapslyft och förutsättningar för skolor att motverka AI-fusk. Genomförandet är inte preciserat och motionen är ännu inte färdigbehandlad.",
     "sourceIds": [
       "l-valmanifest-2026-kunskap",
       "l-valmanifest-2026",
-      "l-webb-ai"
+      "l-webb-ai",
+      "l-mot-2026-2690"
     ],
     "workflowStatus": "publicerad",
-    "lastUpdatedAt": "2026-07-19"
+    "lastUpdatedAt": "2026-11-30"
   },
   {
     "id": "l-naringsliv",
@@ -2212,18 +2214,20 @@
     "id": "l-offentlig-sektor",
     "partyId": "l",
     "topicId": "offentlig-sektor",
-    "summary": "Liberalerna skriver att AI kan bidra till en effektivare offentlig sektor. AI-sidan anger inte vilka verksamheter eller beslutsprocesser som ska använda AI, eller vilka krav på insyn, mänsklig kontroll och upphandling som ska gälla.",
-    "detailedPosition": "På Liberalernas officiella sida om AI och teknikutveckling anges att AI kan bidra till en effektivare offentlig sektor. Sidan beskriver samtidigt att individens frihet, integritet och rättigheter ska skyddas när AI används i både offentlig och privat verksamhet. Den preciserar inte användning i automatiserade myndighetsbeslut, ansvarsfördelning, insyn, överklagande eller upphandling. Tolkning: partiet beskriver AI som en möjlig effektivisering i offentlig sektor, men sidan innehåller inte en närmare modell för offentlig AI-användning.",
-    "evidenceStatus": "generell_dokumenterad",
+    "summary": "Liberalerna vill att offentlig sektor använder gemensamma standarder och digital infrastruktur samt delar data säkert. Partiet anger dokumentation, analys, beslutsstöd, prognoser, handläggning och planering som möjliga AI-användningar, med krav på rättssäkerhet och integritet.",
+    "detailedPosition": "I kommittémotion 2026/27:2690 föreslår Liberalerna gemensamma standarder, interoperabla system och gemensam digital infrastruktur i offentlig sektor, snabbare arbete med säker dataförvaltning samt öppna standarder, dataportabilitet och exitstrategier vid digitala investeringar. Motionen anger att AI kan användas för dokumentation, analys, beslutsstöd, prognoser, handläggning och planering, men att användningen måste vara rättssäker och förenlig med personlig integritet. Den föreslår även att AI och digital teknik används för att minska administrationen i välfärden. Källan preciserar inte regler för automatiserade myndighetsbeslut, insyn eller överklagande.",
+    "evidenceStatus": "konkret_forslag",
     "evidenceTypes": [
-      "partiprogram"
+      "partiprogram",
+      "motion"
     ],
-    "confidenceExplanation": "Klassningen bygger på Liberalernas officiella AI-sida, öppnad och läst 2026-07-31. Sidan kopplar uttryckligen AI till en effektivare offentlig sektor men saknar avgränsade åtgärder för myndigheter, kommuner eller regioner.",
+    "confidenceExplanation": "Kommittémotion 2026/27:2690 är partinivåmaterial med konkreta yrkanden om gemensam digital infrastruktur, säker datadelning och användning av AI och digital teknik för minskad administration. Motionen anger rättssäkerhet och integritet som villkor men saknar en fullständig modell för automatiserade beslut.",
     "sourceIds": [
-      "l-webb-ai"
+      "l-webb-ai",
+      "l-mot-2026-2690"
     ],
     "workflowStatus": "publicerad",
-    "lastUpdatedAt": "2026-07-31"
+    "lastUpdatedAt": "2026-11-30"
   },
   {
     "id": "l-vard-omsorg",
@@ -2280,18 +2284,20 @@
     "id": "l-reglering",
     "partyId": "l",
     "topicId": "reglering",
-    "summary": "Liberalerna vill skapa regler som uppmuntrar innovation och teknikutveckling och skriver att företag ska möta regler i stället för onödig byråkrati. Sidan tar inte ställning till AI-förordningens genomförande, svensk tillsyn eller ansvaret när AI-system orsakar skada.",
-    "detailedPosition": "På Liberalernas officiella AI-sida står att partiet vill skapa regler som uppmuntrar innovation och teknikutveckling. Sidan anger också att företag och entreprenörer ska möta regler som uppmuntrar innovation i stället för onödig byråkrati. Den behandlar inte EU:s AI-förordning, ansvar, säkerhetstestning, öppen källkod eller svenska tillsynsmyndigheter. Tolkning: partiet har en generell innovationsinriktning för AI-reglering, men sidan anger inte en heltäckande regelmodell.",
-    "evidenceStatus": "generell_dokumenterad",
+    "summary": "Liberalerna vill ha ett innovationsvänligt och teknikneutralt AI-regelverk som förenar konkurrenskraft med skydd för fri- och rättigheter. Partiet föreslår regulatoriska testmiljöer där företag, forskare och offentlig sektor kan pröva AI- och datadrivna lösningar under kontrollerade former.",
+    "detailedPosition": "I kommittémotion 2026/27:2690 föreslår Liberalerna ett innovationsvänligt och teknikneutralt regelverk för AI som ska förena innovation och konkurrenskraft med skydd för människors fri- och rättigheter. Partiet beskriver EU:s AI-förordning som viktig för gemensamma spelregler och fortsatt innovation. Motionen föreslår också regulatoriska testmiljöer där företag, forskare och offentliga aktörer kan pröva juridik, säkerhet och etik parallellt med tekniken. Källan anger inte vilken myndighet som ska driva testmiljöerna eller hur svensk AI-tillsyn och skadeståndsansvar ska utformas.",
+    "evidenceStatus": "konkret_forslag",
     "evidenceTypes": [
-      "partiprogram"
+      "partiprogram",
+      "motion"
     ],
-    "confidenceExplanation": "Liberalernas officiella AI-sida öppnades och lästes 2026-07-31. Den uttrycker en tydlig, men övergripande, inriktning om innovationsfrämjande regler utan konkreta förslag om AI-förordningen eller nationell tillsyn.",
+    "confidenceExplanation": "Kommittémotion 2026/27:2690 är partinivåmaterial med riksdagsyrkanden om ett innovationsvänligt och teknikneutralt AI-regelverk samt regulatoriska testmiljöer. Förslagen är konkreta men motionen är ännu inte färdigbehandlad och tillsynsansvar preciseras inte.",
     "sourceIds": [
-      "l-webb-ai"
+      "l-webb-ai",
+      "l-mot-2026-2690"
     ],
     "workflowStatus": "publicerad",
-    "lastUpdatedAt": "2026-07-31"
+    "lastUpdatedAt": "2026-11-30"
   },
   {
     "id": "c-naringsliv",

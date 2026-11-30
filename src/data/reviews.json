@@ -1336,5 +1336,21 @@
       "Pressmeddelandet beskriver inte vilka personuppgifter systemet använder, hur modellen är konstruerad eller när tillsynen väntas vara klar."
     ],
     "notes": "IMY:s officiella pressmeddelande från den 5 november 2026 öppnades och lästes i sin helhet. Titel, myndighetsavsändare, publiceringsdatum, systemets användningsområde och de frågor som tillsynen omfattar kontrollerades. Posten har lagts till i omvärldsbevakningen och används inte som belägg för något partis ståndpunkt. Redaktionell kontroll bekräftade neutral svenska, källtrogen återgivning, korrekt ämneskoppling, synlig primärkälla och tydlig åtskillnad mellan en inledd tillsyn och ett avgörande."
+  },
+  {
+    "id": "granskning-l-ai-digitaliseringsmotion-2026-11-30",
+    "partyId": "l",
+    "reviewer": "Hermes (AI-assisterad research och redaktionell granskning)",
+    "reviewDate": "2026-11-30",
+    "topicsReviewed": [
+      "utbildning",
+      "offentlig-sektor",
+      "reglering"
+    ],
+    "unresolvedQuestions": [
+      "Motionen är inlämnad men ännu inte färdigbehandlad; utskotts- och voteringsutfall saknas.",
+      "Motionen preciserar inte hur AI-fusk ska motverkas, vilken aktör som ska driva regulatoriska testmiljöer eller vilka regler som ska gälla för automatiserade myndighetsbeslut."
+    ],
+    "notes": "Riksdagens renderade dokumentsida, dokumentstatus och fulltext för kommittémotion 2026/27:2690 öppnades och lästes. Titel, datum, motionstyp, samtliga sex undertecknares partitillhörighet och de 19 yrkandena kontrollerades. Nya och ändrade poster utarbetades först för redaktionell granskning. Checklistan i REDAKTIONELL_GRANSKNING.md genomfördes: källtext och attribution verifierades, kommittémotionen skildes från regeringspolitik, publiceringsdatum och evidensklassning kontrollerades, formuleringarna jämfördes med samtliga åtta partiers publicerade texter för utbildning, offentlig sektor och reglering, och begränsningar skrevs ut. De neutrala och fullt källstödda posterna godkändes därefter för publicering. Motionens övriga ämnen har inte integrerats i denna avgränsade granskning."
   }
 ]

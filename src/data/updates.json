@@ -537,5 +537,12 @@
     "title": "IMY:s tillsyn av Arbetsförmedlingens AI-system har lagts till",
     "description": "Omvärldsbevakningen har kompletterats med IMY:s inledda granskning av Arbetsförmedlingens AI-baserade bedömningsstöd. Tillsynen gäller personuppgiftsbehandling, information till arbetssökande och frågan om automatiserat beslutsfattande.",
     "type": "innehall"
+  },
+  {
+    "id": "2026-11-30-l-ai-digitaliseringsmotion",
+    "date": "2026-11-30",
+    "title": "Liberalernas nya AI- och digitaliseringsmotion har granskats",
+    "description": "Kommittémotion 2026/27:2690 tillför konkreta förslag om ett nationellt AI-kunskapslyft, åtgärder mot AI-fusk, offentlig digital infrastruktur och regulatoriska AI-testmiljöer. Tre ämnespositioner har uppdaterats efter redaktionell granskning.",
+    "type": "innehall"
   }
 ]

@@ -1,6 +1,6 @@
 # Forskningsluckor
 
-Statusen är **2026-09-16**. Detta dokument räknas som en del av
+Statusen är **2026-11-30**. Detta dokument räknas som en del av
 transparenskravet: luckor ska redovisas öppet, inte gömmas. Motsvarande
 information är också maskinläsbar direkt i datan (`workflowStatus`,
 frånvaro av `positions`-poster) och syns på varje part i- och ämnessida som
@@ -69,7 +69,10 @@ manifestförslag om rättsväsendets verktyg mot kränkande AI-deepfakes.
 Kultur/upphovsrätt, jämlikhet och AI:s miljöavtryck granskades 2026-08-01
 utan dokumenterade partinivåpositioner. De återstående ämnena barn och unga,
 AI som hållbarhetsverktyg, byggd miljö, rekyleffekter och social hållbarhet
-granskades 2026-08-02 utan dokumenterade partinivåpositioner.
+granskades 2026-08-02 utan dokumenterade partinivåpositioner. Kommittémotion
+2026/27:2690 granskades 2026-11-30 och tillförde konkreta förslag om
+AI-kunskapslyft och AI-fusk, gemensam digital infrastruktur och offentlig
+AI-användning samt innovationsvänlig reglering och regulatoriska testmiljöer.
 
 `sd` (Sverigedemokraterna) — samtliga 19 ämnen är granskade. Social hållbarhet
 granskades 2026-08-02 utan dokumenterad partinivåposition; den nya AI-träffen

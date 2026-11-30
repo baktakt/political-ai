@@ -1558,5 +1558,20 @@
     "officialPolicy": true,
     "archivedUrl": null,
     "isCurrent": true
+  },
+  {
+    "id": "l-mot-2026-2690",
+    "title": "Motion 2026/27:2690 — Liberal AI- och digitaliseringspolitik för Sverige – frihet, innovation och säkerhet (kommittémotion)",
+    "publisher": "Sveriges riksdag",
+    "author": "Elin Andersson m.fl. (L)",
+    "publicationDate": "2026-11-27",
+    "url": "https://data.riksdagen.se/dokument/HE022690",
+    "accessedAt": "2026-11-30",
+    "sourceType": "motion",
+    "excerpt": "Liberalerna vill därför genomföra ett nationellt AI-kunskapslyft. Vi vill att fler ska kunna använda AI i vardagen och på jobbet och att Sverige ska leda teknikrevolutionen.",
+    "supportExplanation": "Kommittémotionen innehåller 19 yrkanden om AI och digitalisering. Den belägger bland annat förslag om ett nationellt AI-kunskapslyft, åtgärder mot AI-fusk, gemensam digital infrastruktur och säker datadelning i offentlig sektor samt innovationsvänliga AI-regler och regulatoriska testmiljöer.",
+    "officialPolicy": true,
+    "archivedUrl": null,
+    "isCurrent": true
   }
 ]
