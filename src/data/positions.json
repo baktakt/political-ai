@@ -1311,19 +1311,20 @@
     "id": "v-kultur-upphovsratt",
     "partyId": "v",
     "topicId": "kultur-upphovsratt",
-    "summary": "Vänsterpartiet vill att upphovsrätten ses över i relation till AI:s inlärning på upphovsrättsskyddat material. Partiet har också i en senare kulturpolitisk partimotion beskrivit AI-användning som en fråga som ställer nya krav på upphovsrätten.",
-    "detailedPosition": "I kommittémotionen AI och upphovsrätt (2023/24:17) yrkar Vänsterpartiet på att regeringen ska tillsätta en utredning som ser över upphovsrättslagstiftningen i relation till AI:s inlärning på upphovsrättsskyddat material. Motionen beskriver upphovsrätten som grund för kulturskapares försörjning och anger samtidigt att internet ska utvecklas som en fri och öppen plattform. I partimotionen Vissa kulturpolitiska frågor (2025/26:2819) återkommer frågan mer övergripande: användningen av AI sägs ställa nya krav på upphovsrätten i samband med musiklivets villkor. Tolkning: partiets dokumenterade linje är att AI och upphovsrätt bör hanteras genom utredning och anpassning av regelverket, snarare än genom en färdig detaljerad modell för ersättning eller licensiering.",
+    "summary": "Vänsterpartiet vill modernisera upphovsrättslagstiftningen i takt med AI-utvecklingen. Partiet vill att människor vars arbete och data används för att träna AI ska få del av de värden som skapas och pekar på nya ersättningsmodeller som ett möjligt spår.",
+    "detailedPosition": "I kommittémotion 2026/27:2570 föreslår Vänsterpartiet att regeringen moderniserar upphovsrättslagstiftningen i takt med AI-utvecklingen. Motionen beskriver hur AI-företag tränar modeller på människors material utan kompensation och anger att nya ersättningsmodeller kan undersökas, men preciserar inte hur de ska utformas. Förslaget bygger vidare på kommittémotion 2023/24:17, där partiet begärde en utredning av upphovsrätten i relation till AI-träning på skyddat material, och på partimotion 2025/26:2819, som konstaterade att AI ställer nya krav på upphovsrätten.",
     "evidenceStatus": "konkret_forslag",
     "evidenceTypes": [
       "motion"
     ],
-    "confidenceExplanation": "Klassningen bygger på kommittémotion 2023/24:17, som innehåller ett konkret yrkande om utredning av AI:s inlärning på upphovsrättsskyddat material, samt på partimotion 2025/26:2819 som visar att frågan fortsatt nämns i partiets kulturpolitik. Inget nyare detaljerat V-förslag om AI-träning, licenser eller ersättningsmodell hittades i denna granskning.",
+    "confidenceExplanation": "Kommittémotion 2026/27:2570 är partinivåmaterial och innehåller ett uttryckligt yrkande om moderniserad upphovsrättslagstiftning samt en skrivning om att undersöka nya ersättningsmodeller. Källan anger inte en färdig licens- eller ersättningsmodell och motionen är ännu inte färdigbehandlad.",
     "sourceIds": [
       "v-mot-2023-17",
-      "v-mot-2025-2819"
+      "v-mot-2025-2819",
+      "v-mot-2026-2570"
     ],
     "workflowStatus": "publicerad",
-    "lastUpdatedAt": "2026-07-22"
+    "lastUpdatedAt": "2026-12-07"
   },
   {
     "id": "v-jamlikhet",
@@ -1801,27 +1802,35 @@
     "id": "v-miljoavtryck",
     "partyId": "v",
     "topicId": "miljoavtryck",
-    "summary": "Ingen dokumenterad V-position om AI:s miljöavtryck hittades i de granskade källorna.",
-    "detailedPosition": "Granskningen omfattade Vänsterpartiets valplattform 2026, partiets officiella AI-sida och Riksdagens öppna data för V-motioner under riksmötet 2025/26 med sökningarna AI, artificiell intelligens, AI datacenter, klimat och energi. Ingen partinivåposition om AI:s el- eller vattenanvändning, datacenter, hårdvarans livscykel eller miljörapportering hittades. Frånvaron ska inte tolkas som att partiet är emot sådana åtgärder.",
-    "evidenceStatus": "ingen_dokumenterad",
-    "evidenceTypes": [],
-    "confidenceExplanation": "Sökningen omfattade Vänsterpartiets valplattform 2026 (hela dokumentet kontrollerat för AI-relaterade skrivningar), den officiella AI-sidan samt Riksdagens öppna data för parti=V, riksmöte 2025/26, med AI, artificiell intelligens, AI datacenter, klimat och energi. Ingen dokumenterad partinivåposition om AI:s miljöavtryck hittades.",
-    "sourceIds": [],
+    "summary": "Vänsterpartiet vill införa ett nationellt regelverk för nya datacenter. Etableringar ska prövas utifrån energianvändning, klimatpåverkan, arbetstillfällen och bidrag till lokalsamhället, med möjliga krav på energieffektivitet och återanvändning av överskottsvärme.",
+    "detailedPosition": "I kommittémotion 2026/27:2570 beskriver Vänsterpartiet generativ AI:s ökande elanvändning och kopplar behovet av datacenter till Europas digitala suveränitet. Partiet föreslår ett nationellt regelverk för etablering av nya datacenter. Enligt motionen ska prövningen omfatta energianvändning, klimatpåverkan, skapade arbetstillfällen och bidrag till lokalsamhället; regelverket kan även innehålla mätbara krav på energieffektivitet och en miniminivå för återanvändning av överskottsvärme. Källan anger inte krav på vattenanvändning, hårdvarans livscykel eller utsläppsrapportering per AI-modell.",
+    "evidenceStatus": "konkret_forslag",
+    "evidenceTypes": [
+      "motion"
+    ],
+    "confidenceExplanation": "Kommittémotion 2026/27:2570 är partinivåmaterial och innehåller ett konkret riksdagsyrkande om nationellt regelverk för nya datacenter samt angivna prövningsgrunder och möjliga effektivitetskrav. Motionen är ännu inte färdigbehandlad och den exakta regelutformningen anges inte.",
+    "sourceIds": [
+      "v-mot-2026-2570"
+    ],
     "workflowStatus": "publicerad",
-    "lastUpdatedAt": "2026-07-25"
+    "lastUpdatedAt": "2026-12-07"
   },
   {
     "id": "v-suveranitet",
     "partyId": "v",
     "topicId": "suveranitet",
-    "summary": "Ingen dokumenterad V-position om AI-suveränitet och AI-infrastruktur hittades i de granskade källorna.",
-    "detailedPosition": "Granskningen omfattade Vänsterpartiets valplattform 2026, partiets officiella AI-sida och Riksdagens öppna data för V-motioner under riksmötet 2025/26 med sökningarna AI, artificiell intelligens, AI molntjänster, AI språkmodell och digital infrastruktur. Ingen partinivåposition om AI-specifika molntjänster, beräkningskraft, språkmodeller, superdatorer eller beroende av utländska AI-leverantörer hittades. Frånvaron ska inte tolkas som att partiet är emot sådana satsningar.",
-    "evidenceStatus": "ingen_dokumenterad",
-    "evidenceTypes": [],
-    "confidenceExplanation": "Sökningen omfattade Vänsterpartiets valplattform 2026 (hela dokumentet kontrollerat för AI-relaterade skrivningar), den officiella AI-sidan samt Riksdagens öppna data för parti=V, riksmöte 2025/26, med AI, artificiell intelligens, AI molntjänster, AI språkmodell och digital infrastruktur. Ingen dokumenterad partinivåposition om AI-suveränitet hittades.",
-    "sourceIds": [],
+    "summary": "Vänsterpartiet vill minska beroendet av amerikanska teknikföretag genom ökad svensk och europeisk digital suveränitet. Partiet vill höja ambitionerna för europeiska molntjänster och öppen källkod samt komplettera Sveriges molnpolicy med mer konkret vägledning.",
+    "detailedPosition": "I kommittémotion 2026/27:2570 beskriver Vänsterpartiet koncentrationen av AI-utveckling till ett fåtal amerikanska teknikföretag som ett beroende som bör motverkas. Partiet vill öka Sveriges och EU:s digitala suveränitet genom högre ambitioner för europeiska molntjänster och främjande av öppen källkod. Motionen innehåller också ett riksdagsyrkande om att regeringen ska se över En molnpolicy för Sverige och komplettera den med mer konkret vägledning. Källan anger inte förslag om svenska språkmodeller, superdatorer eller en statligt ägd AI-modell.",
+    "evidenceStatus": "konkret_forslag",
+    "evidenceTypes": [
+      "motion"
+    ],
+    "confidenceExplanation": "Kommittémotion 2026/27:2570 är partinivåmaterial och innehåller ett konkret yrkande om reviderad molnpolicy samt uttryckliga inriktningar om europeiska molntjänster, öppen källkod och digital suveränitet. Motionen är ännu inte färdigbehandlad och preciserar inte finansiering eller ägande.",
+    "sourceIds": [
+      "v-mot-2026-2570"
+    ],
     "workflowStatus": "publicerad",
-    "lastUpdatedAt": "2026-07-25"
+    "lastUpdatedAt": "2026-12-07"
   },
   {
     "id": "v-rekyleffekter",

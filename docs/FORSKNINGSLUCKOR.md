@@ -1,6 +1,6 @@
 # Forskningsluckor
 
-Statusen är **2026-11-30**. Detta dokument räknas som en del av
+Statusen är **2026-12-07**. Detta dokument räknas som en del av
 transparenskravet: luckor ska redovisas öppet, inte gömmas. Motsvarande
 information är också maskinläsbar direkt i datan (`workflowStatus`,
 frånvaro av `positions`-poster) och syns på varje part i- och ämnessida som
@@ -147,6 +147,11 @@ granskades 2026-08-02 utan dokumenterad partinivåposition; den nya AI-träffen
   granskades 2026-07-23 mot AI-sidan och Riksdagens öppna data utan att
   dokumenterade partinivåpositioner om dessa AI-ämnen hittades.
 - **V / barn och unga, miljöavtryck, suveränitet och rekyleffekter:** granskades 2026-07-25 mot valplattformen 2026, AI-sidan och Riksdagens öppna data utan att dokumenterade partinivåpositioner hittades. V:s valplattform 2026 innehåller inga separata AI-skrivningar.
+- **V / miljöavtryck och suveränitet:** kommittémotion 2026/27:2570 granskades
+  2026-12-07 och tillförde konkreta förslag om europeiska molntjänster, öppen
+  källkod och tydligare molnpolicy samt ett nationellt regelverk för nya
+  datacenter. Den tidigare redovisade frånvaron av dokumenterade positioner
+  för dessa två ämnen är därmed ersatt; rekyleffekter saknar fortsatt belägg.
 - **V / demokrati och reglering:** granskades 2026-07-25. AI-sidan behandlar demokratisk påverkan generellt; kommittémotion 2025/26:3947 innehåller konkreta förslag om rättssäkerhets- och integritetsskydd vid AI-ansiktsigenkänning i realtid, men inte en heltäckande AI-regleringsmodell.
 - **S:** inga dokumenterade ståndpunkter hittades specifikt om AI-kompisar/
   chattbottar för barn, datacenters vattenanvändning och rapporteringskrav,

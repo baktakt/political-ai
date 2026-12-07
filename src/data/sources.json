@@ -1573,5 +1573,20 @@
     "officialPolicy": true,
     "archivedUrl": null,
     "isCurrent": true
+  },
+  {
+    "id": "v-mot-2026-2570",
+    "title": "Motion 2026/27:2570 — Demokratisk digitalisering och AI-utveckling (kommittémotion)",
+    "publisher": "Sveriges riksdag",
+    "author": "Umihana Rasovic m.fl. (V)",
+    "publicationDate": "2026-11-26",
+    "url": "https://data.riksdagen.se/dokument/HE022570",
+    "accessedAt": "2026-12-07",
+    "sourceType": "motion",
+    "excerpt": "Regeringen bör införa ett nationellt regelverk för etablering av nya datacenter.",
+    "supportExplanation": "Kommittémotionen innehåller konkreta förslag om europeiska molntjänster, öppen källkod och en tydligare svensk molnpolicy, moderniserad upphovsrätt med möjliga nya ersättningsmodeller samt ett nationellt regelverk för datacenter med energi-, klimat- och samhällskrav.",
+    "officialPolicy": true,
+    "archivedUrl": null,
+    "isCurrent": true
   }
 ]
